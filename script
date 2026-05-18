@@ -1,0 +1,22 @@
+Last login: Mon May 18 09:24:39 on ttys000
+mac@macs-MBP ~ % >....                                                          
+  if (score > 1) {
+    label = "positif";
+    interpretation = "Komentar ini menunjukkan persepsi positif pengunjung terhadap obyek wisata pantai.";
+  } else if (score < -1) {
+    label = "negatif";
+    interpretation = "Komentar ini menunjukkan keluhan atau pengalaman negatif dari pengunjung.";
+  }
+
+  const resultBox = document.getElementById("resultBox");
+  const sentimentLabel = document.getElementById("sentimentLabel");
+  const sentimentScore = document.getElementById("sentimentScore");
+  const interpretationText = document.getElementById("interpretation");
+
+  resultBox.classList.remove("hidden", "positive", "negative", "neutral");
+  resultBox.classList.add(label === "positif" ? "positive" : label === "negatif" ? "negative" : "neutral");
+
+  sentimentLabel.textContent = label.toUpperCase();
+  sentimentScore.textContent = score;
+  interpretationText.textContent = interpretation;
+}

@@ -1,0 +1,25 @@
+Last login: Mon May 18 09:17:45 on ttys000
+mac@macs-MBP ~ % >....                                                          
+      <p><b>Skor Sentimen:</b> <span id="sentimentScore"></span></p>
+      <p id="interpretation"></p>
+    </div>
+  </div>
+</section>
+
+<section class="guide">
+  <h2>📘 Cara Penggunaan</h2>
+  <div class="steps">
+    <div>1. Masukkan komentar pengunjung.</div>
+    <div>2. Klik tombol analisis sentimen.</div>
+    <div>3. Lihat hasil positif, negatif, atau netral.</div>
+    <div>4. Gunakan hasil sebagai data awal penelitian.</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 | Website Analisis Sentimen Wisata Pantai</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

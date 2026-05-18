@@ -1,0 +1,19 @@
+Last login: Mon May 18 09:25:31 on ttys000
+mac@macs-MBP ~ % >....                                                          
+500 Z" fill="#0F8CC9"/>
+  <path d="M0 405 C160 370 280 430 430 395 C560 360 640 375 700 355 L700 500 L0 500 Z" fill="#F9D976"/>
+  <path d="M205 330 C250 250 280 195 315 145" stroke="#7B4F27" stroke-width="18" stroke-linecap="round"/>
+  <path d="M315 145 C255 135 215 160 185 195 C245 190 290 175 315 145Z" fill="#2A9D8F"/>
+  <path d="M315 145 C360 105 415 95 475 115 C410 145 360 150 315 145Z" fill="#2A9D8F"/>
+  <path d="M315 145 C345 170 360 220 355 275 C320 225 305 185 315 145Z" fill="#2A9D8F"/>
+  <rect x="95" y="275" width="150" height="85" rx="18" fill="#FFFFFF"/>
+  <rect x="115" y="295" width="55" height="45" rx="8" fill="#BDEFFF"/>
+  <rect x="180" y="295" width="45" height="45" rx="8" fill="#BDEFFF"/>
+  <path d="M90 275 L170 220 L250 275 Z" fill="#FFB703"/>
+  <circle cx="510" cy="345" r="16" fill="#FFFFFF"/>
+  <circle cx="560" cy="365" r="12" fill="#FFFFFF"/>
+  <circle cx="610" cy="340" r="10" fill="#FFFFFF"/>
+  <text x="350" y="455" font-family="Arial" font-size="28" font-weight="700" fill="#17324D" text-anchor="middle">
+    Sentimen Wisata Pantai
+  </text>
+</svg>
